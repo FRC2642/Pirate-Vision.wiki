@@ -10,3 +10,4 @@ The image is directly processed on the roboRIO using the exact same code used to
 
 # Theory
 On the field for almost all FRC games is retroreflective tape. Retroreflective means that a light source will be reflected directly back at the source rather than bouncing off at an angle like a mirror. Tracking this tape will be the goal of this vision system.
+![Retroreflective Example](https://s3.amazonaws.com/screensteps_live/images/Wpilib/288983/1/rendered/621F2EEB-8B59-40EB-8A29-6057EA7807A7.png)
