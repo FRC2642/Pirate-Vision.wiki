@@ -11,3 +11,11 @@ The image is directly processed on the roboRIO using the exact same code used to
 # Theory
 On the field for almost all FRC games is retroreflective tape. Retroreflective means that a light source will be reflected directly back at the source rather than bouncing off at an angle like a mirror. Tracking this tape will be the goal of this vision system.
 ![Retroreflective Example](https://s3.amazonaws.com/screensteps_live/images/Wpilib/288983/1/rendered/621F2EEB-8B59-40EB-8A29-6057EA7807A7.png)
+
+# Required materials
+1) [RoboRIO](https://www.andymark.com/NI-roboRIO-p/am-3000.htm)
+2) [Green 60 mm HALO LEDs](https://www.superbrightleds.com/cat/led-headlight-accent-lights/)
+3) [Microsoft Lifecam HD-3000 USB Webcam](http://www.andymark.com/Microsoft-Lifecam-HD-3000-Camera-p/am-3025.htm)
+4) [Reflective Material 3M Tape](http://www.andymark.com/product-p/am-2934.htm)
+
+Most years some reflective tape will come with your kit of parts. Other LEDs besides green can be used but is typically the go to color because the other two primary colors, blue and red, are alliance colors and could cause unwanted noise.
