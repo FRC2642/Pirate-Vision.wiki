@@ -1,0 +1,1 @@
+This project is designed to be a tutorial to create a inexpensive and effective vision system for FRC games.
